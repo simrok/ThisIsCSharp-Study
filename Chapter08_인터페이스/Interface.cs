@@ -50,7 +50,7 @@ namespace Interface
                 if (temperature == "")
                     break;
 
-                logger.WriteLog("현재 온도: " + temperature);
+                logger.WriteLog("현재 온도: " + temperature);   // 현재 객체의 WriteLong를 사용
             }
         }
     }
