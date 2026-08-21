@@ -1,8 +1,13 @@
 {
   "version": 2,
-  "dgSpecHash": "/7WNdq8DU2o=",
+  "dgSpecHash": "B9JHF561n4k=",
   "success": true,
-  "projectFilePath": "C:\\Users\\lenovo\\Desktop\\ThisIsCSharpStudy\\ThisIsCSharpStudy\\ThisIsCSharpStudy.csproj",
-  "expectedPackageFiles": [],
+  "projectFilePath": "C:\\Users\\MBC-501-29\\Desktop\\ThisIsCSharpStudy\\ThisIsCSharpStudy\\ThisIsCSharpStudy.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\MBC-501-29\\.nuget\\packages\\microsoft.netcore.app.ref\\8.0.30\\microsoft.netcore.app.ref.8.0.30.nupkg.sha512",
+    "C:\\Users\\MBC-501-29\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\8.0.30\\microsoft.windowsdesktop.app.ref.8.0.30.nupkg.sha512",
+    "C:\\Users\\MBC-501-29\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\8.0.30\\microsoft.aspnetcore.app.ref.8.0.30.nupkg.sha512",
+    "C:\\Users\\MBC-501-29\\.nuget\\packages\\microsoft.netcore.app.host.win-x64\\8.0.30\\microsoft.netcore.app.host.win-x64.8.0.30.nupkg.sha512"
+  ],
   "logs": []
 }
