@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ThisIsCSharpStudy")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+941af79c5801aef06079f80835b8793222629a61")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4bd5d87b0be161d88b6004d744a02e36364a0463")]
 [assembly: System.Reflection.AssemblyProductAttribute("ThisIsCSharpStudy")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ThisIsCSharpStudy")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
